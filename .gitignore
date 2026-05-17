@@ -1,15 +1,25 @@
 # Model files - too large for GitHub
 model/
 models/
+donut_trained_model/
+final_donut_model/
+lightning_logs/
 *.safetensors
 *.bin
 *.pt
 *.pth
 *.whl
+*.ckpt
+*.zip
 
 # Dataset files - hosted on Hugging Face
 dataset_splits/
 data/
+dataset_download/
+train/
+val/
+test/
+splits/
 
 # Python
 __pycache__/
